@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій сайт у Docker</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #0db7ed, #384d54);
+            color: #1f2a30;
+        }
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px 48px;
+            max-width: 560px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+        }
+        h1 { margin-top: 0; color: #0b7fab; }
+        table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+        td { padding: 8px 0; border-bottom: 1px solid #e3e8eb; }
+        td:first-child { color: #6b7a82; width: 45%; }
+        .badge {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: #e6f7fd;
+            color: #0b7fab;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Привіт, Docker! 🐳</h1>
+        <p>Це оновлена версія сайту. Сторінку віддає веб-сервер nginx, який працює в Docker-контейнері на основі Linux-образу nginx:stable-alpine.</p>
+        <table>
+            <tr><td>Студент</td><td>Скаковський Олександр</td></tr>
+            <tr><td>Група</td><td>ІТ-42</td></tr>
+            <tr><td>Практична робота</td><td>ПР-28 «Робота з Docker»</td></tr>
+            <tr><td>Образ</td><td>my-static-website</td></tr>
+            <tr><td>Контейнер</td><td>static-website</td></tr>
+            <tr><td>Порт</td><td>8080 → 80</td></tr>
+        </table>
+        <span class="badge">Контейнер працює ✔</span>
+    </div>
+</body>
+</html>
